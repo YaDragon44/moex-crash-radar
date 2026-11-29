@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-11-28T16:48:54.224510+00:00",
+  "generated_at_utc": "2026-11-29T01:12:51.221663+00:00",
   "tracked_states": [
     "ARMED",
     "LONG_READY",
     "WATCH"
   ],
-  "signal_count": 52,
-  "scored_count": 51,
+  "signal_count": 53,
+  "scored_count": 52,
   "summary": {
     "ARMED": {
-      "signals": 35,
+      "signals": 36,
       "24h": {
-        "n": 33,
-        "avg_forward_return": -0.010274497754657561,
-        "avg_mfe": 0.009218171652548056,
-        "avg_mae": -0.0271345157989067,
-        "positive_rate": 0.3333333333333333
+        "n": 34,
+        "avg_forward_return": -0.010323836791838688,
+        "avg_mfe": 0.009026661062361985,
+        "avg_mae": -0.026817353894503508,
+        "positive_rate": 0.3235294117647059
       },
       "72h": {
         "n": 32,
@@ -1275,12 +1275,25 @@
       "signal_time": "2026-11-28T00:00:08.367457+00:00",
       "state": "ARMED",
       "entry_price": 59922.9,
-      "horizons": {}
+      "horizons": {
+        "24h": {
+          "forward_return": -0.01195202501881587,
+          "mfe": 0.002706811586221658,
+          "mae": -0.016351011049198227,
+          "bars": 6
+        }
+      }
     },
     {
       "signal_time": "2026-11-28T07:38:12.736446+00:00",
       "state": "ARMED",
       "entry_price": 60030.8,
+      "horizons": {}
+    },
+    {
+      "signal_time": "2026-11-28T16:48:53.343240+00:00",
+      "state": "ARMED",
+      "entry_price": 59495.8,
       "horizons": {}
     }
   ],
