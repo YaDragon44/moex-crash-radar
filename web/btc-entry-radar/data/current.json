@@ -4,49 +4,49 @@
     "price_confirm_4h": false,
     "new_local_low_4h": true,
     "oi_regime": "STABLE",
-    "stop_atr": 0.39480958543079403,
+    "stop_atr": -0.04677404085110453,
     "data_ready": true,
     "position_open": false
   },
   "output": {
-    "state": "WATCH",
+    "state": "NO_TRADE",
     "action": "WAIT",
     "standard_size": 0.0,
     "why": [
-      "Fear zone is present",
-      "BTC still makes a local low",
-      "Price reversal is not confirmed"
+      "Risk gate failed",
+      "Stop distance is invalid or >2 ATR",
+      "Entry is too late or structure unclear"
     ],
-    "invalidation": "BTC stops making local lows"
+    "invalidation": "Valid stop <=2 ATR"
   },
   "market": {
-    "price": 50625.2,
-    "timestamp": "2026-12-04T04:00:00+00:00",
-    "age_h": 6.230549165833334,
+    "price": 48779.9,
+    "timestamp": "2026-12-04T16:00:00+00:00",
+    "age_h": 4.7140771444444445,
     "fresh": true,
     "price_confirm_4h": false,
     "new_local_low_4h": true,
-    "atr14_4h": 2108.557142857143,
-    "swing_low_4h": 50847.0,
-    "stop_price": 49792.72142857143,
-    "stop_atr": 0.39480958543079403
+    "atr14_4h": 2414.342857142858,
+    "swing_low_4h": 50100.0,
+    "stop_price": 48892.828571428574,
+    "stop_atr": -0.04677404085110453
   },
   "crowd": {
     "value": 6.0,
     "classification": "Extreme Fear",
     "timestamp": "2026-12-04T00:00:00+00:00",
-    "age_h": 10.230549165833333,
+    "age_h": 20.714077144444445,
     "fresh": true
   },
   "open_interest": {
     "regime": "STABLE",
-    "timestamp": "2026-12-04T08:00:00+00:00",
-    "age_h": 2.230549165833333,
+    "timestamp": "2026-12-04T20:00:00+00:00",
+    "age_h": 0.7140771444444445,
     "fresh": true,
-    "oi_value": 3765372.530000024,
-    "delta_24h": -0.006000848387394897,
+    "oi_value": 3753424.0700000185,
+    "delta_24h": 0.013785950087499721,
     "delta_p10": -0.04228094703732412,
-    "delta_p90": 0.06377735112682603,
+    "delta_p90": 0.060232316896028607,
     "points": 100
   },
   "quality": {
@@ -58,5 +58,5 @@
     "oi": "LIVE",
     "errors": {}
   },
-  "generated_at_utc": "2026-12-04T10:13:49.976997+00:00"
+  "generated_at_utc": "2026-12-04T20:42:50.677720+00:00"
 }
