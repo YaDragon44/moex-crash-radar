@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-05T17:07:22.808824+00:00",
+  "generated_at_utc": "2026-12-06T01:38:56.379353+00:00",
   "tracked_states": [
     "ARMED",
     "LONG_READY",
     "WATCH"
   ],
-  "signal_count": 59,
-  "scored_count": 58,
+  "signal_count": 60,
+  "scored_count": 59,
   "summary": {
     "ARMED": {
       "signals": 39,
@@ -25,11 +25,11 @@
         "positive_rate": 0.3157894736842105
       },
       "7d": {
-        "n": 36,
-        "avg_forward_return": -0.09718749434523646,
-        "avg_mfe": 0.022742859676222135,
-        "avg_mae": -0.12848739164422637,
-        "positive_rate": 0.05555555555555555
+        "n": 37,
+        "avg_forward_return": -0.10176594469345104,
+        "avg_mfe": 0.023095848057203362,
+        "avg_mae": -0.13347557329371224,
+        "positive_rate": 0.05405405405405406
       }
     },
     "LONG_READY": {
@@ -57,7 +57,7 @@
       }
     },
     "WATCH": {
-      "signals": 18,
+      "signals": 19,
       "24h": {
         "n": 18,
         "avg_forward_return": -0.016921581416427196,
@@ -1375,7 +1375,7 @@
           "bars": 18
         },
         "7d": {
-          "forward_return": -0.27357225215897596,
+          "forward_return": -0.2737588199503158,
           "mfe": 0.03368641147778484,
           "mae": -0.31445412953519414,
           "bars": 42
@@ -1398,6 +1398,12 @@
           "mfe": 0.035803429772527595,
           "mae": -0.025283709085764494,
           "bars": 18
+        },
+        "7d": {
+          "forward_return": -0.2664035894378366,
+          "mfe": 0.035803429772527595,
+          "mae": -0.31305011267520233,
+          "bars": 42
         }
       }
     },
@@ -1475,6 +1481,12 @@
       "signal_time": "2026-12-05T07:34:26.587306+00:00",
       "state": "ARMED",
       "entry_price": 44130.6,
+      "horizons": {}
+    },
+    {
+      "signal_time": "2026-12-05T17:07:22.058214+00:00",
+      "state": "WATCH",
+      "entry_price": 42268.3,
       "horizons": {}
     }
   ],
