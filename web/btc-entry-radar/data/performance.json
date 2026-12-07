@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T22:45:10.910659+00:00",
+  "generated_at_utc": "2026-12-07T07:56:05.258484+00:00",
   "tracked_states": [
     "ARMED",
     "LONG_READY",
@@ -11,11 +11,11 @@
     "ARMED": {
       "signals": 40,
       "24h": {
-        "n": 39,
-        "avg_forward_return": -0.01071522697682465,
-        "avg_mfe": 0.009982273010852794,
-        "avg_mae": -0.030738465666434525,
-        "positive_rate": 0.3333333333333333
+        "n": 40,
+        "avg_forward_return": -0.008055746238335545,
+        "avg_mfe": 0.012339734934899583,
+        "avg_mae": -0.02977251755227785,
+        "positive_rate": 0.35
       },
       "72h": {
         "n": 38,
@@ -1513,7 +1513,14 @@
       "signal_time": "2026-12-06T01:38:55.277170+00:00",
       "state": "ARMED",
       "entry_price": 43078.9,
-      "horizons": {}
+      "horizons": {
+        "24h": {
+          "forward_return": 0.09566400256273955,
+          "mfe": 0.1042807499727243,
+          "mae": 0.007899458899832457,
+          "bars": 6
+        }
+      }
     }
   ],
   "interpretation": "Descriptive shadow statistics only; not calibrated probabilities or proof of edge."
