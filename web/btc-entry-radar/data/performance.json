@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-07T21:48:02.270886+00:00",
+  "generated_at_utc": "2026-12-08T10:51:19.267196+00:00",
   "tracked_states": [
     "ARMED",
     "LONG_READY",
     "WATCH"
   ],
-  "signal_count": 61,
-  "scored_count": 60,
+  "signal_count": 62,
+  "scored_count": 61,
   "summary": {
     "ARMED": {
-      "signals": 40,
+      "signals": 41,
       "24h": {
         "n": 40,
         "avg_forward_return": -0.008055746238335545,
@@ -18,11 +18,11 @@
         "positive_rate": 0.35
       },
       "72h": {
-        "n": 38,
-        "avg_forward_return": -0.03191021962600448,
-        "avg_mfe": 0.017179225937522778,
-        "avg_mae": -0.06138619743927771,
-        "positive_rate": 0.3157894736842105
+        "n": 39,
+        "avg_forward_return": -0.029070677542915126,
+        "avg_mfe": 0.01943085879593799,
+        "avg_mae": -0.061754852780868244,
+        "positive_rate": 0.3333333333333333
       },
       "7d": {
         "n": 37,
@@ -74,7 +74,7 @@
       },
       "7d": {
         "n": 17,
-        "avg_forward_return": -0.07197660985042109,
+        "avg_forward_return": -0.07209577722986461,
         "avg_mfe": 0.028281962462917306,
         "avg_mae": -0.13177391195952387,
         "positive_rate": 0.11764705882352941
@@ -1450,7 +1450,7 @@
           "bars": 18
         },
         "7d": {
-          "forward_return": -0.1816823639568187,
+          "forward_return": -0.18370820940735844,
           "mfe": 0.05853436880370122,
           "mae": -0.2979748430270984,
           "bars": 42
@@ -1505,6 +1505,12 @@
           "mfe": 0.029607573882974636,
           "mae": -0.07576375576130845,
           "bars": 6
+        },
+        "72h": {
+          "forward_return": 0.0788319216144806,
+          "mfe": 0.1049929074157161,
+          "mae": -0.07576375576130845,
+          "bars": 18
         }
       }
     },
@@ -1533,6 +1539,12 @@
           "bars": 6
         }
       }
+    },
+    {
+      "signal_time": "2026-12-07T21:48:01.273521+00:00",
+      "state": "ARMED",
+      "entry_price": 47658.5,
+      "horizons": {}
     }
   ],
   "interpretation": "Descriptive shadow statistics only; not calibrated probabilities or proof of edge."
