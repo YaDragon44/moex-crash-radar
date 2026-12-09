@@ -2,11 +2,11 @@
   "version": "1.6",
   "cadence_minutes": 15,
   "retention_records": 2880,
-  "record_count": 1001,
+  "record_count": 1002,
   "first_generated_at": "2026-09-12T15:13:27.289827+00:00",
-  "last_generated_at": "2026-12-08T16:40:10.587681+00:00",
+  "last_generated_at": "2026-12-09T18:55:36.873973+00:00",
   "confirmed_transition_count": 39,
-  "regime_change_count": 73,
+  "regime_change_count": 74,
   "records": [
     {
       "generated_at": "2026-09-12T15:13:27.289827+00:00",
@@ -18024,6 +18024,24 @@
       "transition": "WATCH RISK-OFF · 1/2",
       "investor_action": "REDUCE RISK",
       "trader_action": "REDUCE EXPOSURE",
+      "quality_ready": true
+    },
+    {
+      "generated_at": "2026-12-09T18:55:36.873973+00:00",
+      "btc_price": 50986.8,
+      "btc_change_24h_pct": 7.05,
+      "total_change_24h_pct": 2.499303176203916,
+      "crowd_score": 60,
+      "crowd_state": "NEUTRAL",
+      "risk_score": 38,
+      "risk_status": "MODERATE",
+      "regime": "RISK-ON",
+      "regime_candidate": "RISK-ON",
+      "regime_confirmed": false,
+      "candidate_count": 1,
+      "transition": "WATCH RISK-ON · 1/2",
+      "investor_action": "BUY GRADUALLY",
+      "trader_action": "LONG BIAS",
       "quality_ready": true
     }
   ]
