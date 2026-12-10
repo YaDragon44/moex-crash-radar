@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T11:08:10.047754+00:00",
+  "generated_at_utc": "2026-12-10T02:55:12.220265+00:00",
   "tracked_states": [
     "ARMED",
     "LONG_READY",
@@ -12,7 +12,7 @@
       "signals": 42,
       "24h": {
         "n": 42,
-        "avg_forward_return": -0.007338403281570604,
+        "avg_forward_return": -0.007351705948755373,
         "avg_mfe": 0.012832327770853488,
         "avg_mae": -0.029787016676183626,
         "positive_rate": 0.35714285714285715
@@ -25,11 +25,11 @@
         "positive_rate": 0.35
       },
       "7d": {
-        "n": 37,
-        "avg_forward_return": -0.10149869784940822,
-        "avg_mfe": 0.023095848057203362,
-        "avg_mae": -0.13347557329371224,
-        "positive_rate": 0.05405405405405406
+        "n": 38,
+        "avg_forward_return": -0.10296984125823709,
+        "avg_mfe": 0.02256548452767201,
+        "avg_mae": -0.13839766625514766,
+        "positive_rate": 0.05263157894736842
       }
     },
     "LONG_READY": {
@@ -59,11 +59,11 @@
     "WATCH": {
       "signals": 20,
       "24h": {
-        "n": 19,
-        "avg_forward_return": -0.010521555018911716,
-        "avg_mfe": 0.022292593958878438,
-        "avg_mae": -0.037539450374750725,
-        "positive_rate": 0.3684210526315789
+        "n": 20,
+        "avg_forward_return": -0.007108673933409432,
+        "avg_mfe": 0.024761668974403822,
+        "avg_mae": -0.036545506220717214,
+        "positive_rate": 0.4
       },
       "72h": {
         "n": 19,
@@ -1473,6 +1473,12 @@
           "mfe": 0.002942033935011912,
           "mae": -0.32051510582825926,
           "bars": 18
+        },
+        "7d": {
+          "forward_return": -0.1574021473849051,
+          "mfe": 0.002942033935011912,
+          "mae": -0.32051510582825926,
+          "bars": 42
         }
       }
     },
@@ -1571,7 +1577,7 @@
       "entry_price": 47609.5,
       "horizons": {
         "24h": {
-          "forward_return": 0.020918094077862603,
+          "forward_return": 0.020359382056102326,
           "mfe": 0.034457408710446336,
           "mae": -0.02957813041514823,
           "bars": 6
@@ -1582,7 +1588,14 @@
       "signal_time": "2026-12-08T23:29:23.939742+00:00",
       "state": "WATCH",
       "entry_price": 47682.5,
-      "horizons": {}
+      "horizons": {
+        "24h": {
+          "forward_return": 0.05773606669113396,
+          "mfe": 0.07167409426938609,
+          "mae": -0.01766056729408061,
+          "bars": 6
+        }
+      }
     }
   ],
   "interpretation": "Descriptive shadow statistics only; not calibrated probabilities or proof of edge."
