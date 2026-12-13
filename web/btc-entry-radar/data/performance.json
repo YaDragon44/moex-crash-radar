@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-12T23:59:15.069345+00:00",
+  "generated_at_utc": "2026-12-13T13:15:35.113879+00:00",
   "tracked_states": [
     "ARMED",
     "LONG_READY",
     "WATCH"
   ],
-  "signal_count": 65,
+  "signal_count": 66,
   "scored_count": 65,
   "summary": {
     "ARMED": {
@@ -25,11 +25,11 @@
         "positive_rate": 0.3333333333333333
       },
       "7d": {
-        "n": 39,
-        "avg_forward_return": -0.09837879415025866,
-        "avg_mfe": 0.02603634301129824,
-        "avg_mae": -0.13679166855017744,
-        "positive_rate": 0.07692307692307693
+        "n": 40,
+        "avg_forward_return": -0.09308528025173782,
+        "avg_mfe": 0.0300403815214799,
+        "avg_mae": -0.13317439036392717,
+        "positive_rate": 0.1
       }
     },
     "LONG_READY": {
@@ -1573,6 +1573,12 @@
           "mfe": 0.13196947925782698,
           "mae": 0.007899458899832457,
           "bars": 18
+        },
+        "7d": {
+          "forward_return": 0.11336176179057489,
+          "mfe": 0.18619788341856447,
+          "mae": 0.007899458899832457,
+          "bars": 42
         }
       }
     },
