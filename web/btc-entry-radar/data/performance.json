@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-13T13:15:35.113879+00:00",
+  "generated_at_utc": "2026-12-14T06:22:11.141698+00:00",
   "tracked_states": [
     "ARMED",
     "LONG_READY",
     "WATCH"
   ],
-  "signal_count": 66,
-  "scored_count": 65,
+  "signal_count": 67,
+  "scored_count": 66,
   "summary": {
     "ARMED": {
-      "signals": 42,
+      "signals": 43,
       "24h": {
         "n": 42,
         "avg_forward_return": -0.007351705948755373,
@@ -66,11 +66,11 @@
         "positive_rate": 0.4090909090909091
       },
       "72h": {
-        "n": 20,
-        "avg_forward_return": -0.020368561287288627,
-        "avg_mfe": 0.03176422877929477,
-        "avg_mae": -0.0657637519783069,
-        "positive_rate": 0.2
+        "n": 21,
+        "avg_forward_return": -0.018660253107383253,
+        "avg_mfe": 0.031764582914853366,
+        "avg_mae": -0.06424123344673205,
+        "positive_rate": 0.23809523809523808
       },
       "7d": {
         "n": 19,
@@ -1649,6 +1649,12 @@
           "mfe": 0.00884721619590878,
           "mae": -0.03379086281523502,
           "bars": 6
+        },
+        "72h": {
+          "forward_return": 0.01550591049072425,
+          "mfe": 0.03177166562602518,
+          "mae": -0.03379086281523502,
+          "bars": 18
         }
       }
     },
@@ -1664,6 +1670,12 @@
           "bars": 6
         }
       }
+    },
+    {
+      "signal_time": "2026-12-13T13:15:34.199242+00:00",
+      "state": "ARMED",
+      "entry_price": 47688.9,
+      "horizons": {}
     }
   ],
   "interpretation": "Descriptive shadow statistics only; not calibrated probabilities or proof of edge."
