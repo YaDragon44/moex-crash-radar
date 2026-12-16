@@ -2,11 +2,11 @@
   "version": "1.6",
   "cadence_minutes": 15,
   "retention_records": 2880,
-  "record_count": 1007,
+  "record_count": 1008,
   "first_generated_at": "2026-09-12T15:13:27.289827+00:00",
-  "last_generated_at": "2026-12-14T22:31:53.456056+00:00",
-  "confirmed_transition_count": 40,
-  "regime_change_count": 76,
+  "last_generated_at": "2026-12-16T01:07:24.512679+00:00",
+  "confirmed_transition_count": 41,
+  "regime_change_count": 77,
   "records": [
     {
       "generated_at": "2026-09-12T15:13:27.289827+00:00",
@@ -18132,6 +18132,24 @@
       "transition": "WATCH NEUTRAL -> RISK-OFF · 1/2",
       "investor_action": "HOLD",
       "trader_action": "WAIT",
+      "quality_ready": true
+    },
+    {
+      "generated_at": "2026-12-16T01:07:24.512679+00:00",
+      "btc_price": 44386.0,
+      "btc_change_24h_pct": -2.61,
+      "total_change_24h_pct": -4.505474568759808,
+      "crowd_score": 51,
+      "crowd_state": "NEUTRAL",
+      "risk_score": 60,
+      "risk_status": "HIGH",
+      "regime": "RISK-OFF",
+      "regime_candidate": "RISK-OFF",
+      "regime_confirmed": true,
+      "candidate_count": 2,
+      "transition": "CONFIRMED -> RISK-OFF",
+      "investor_action": "REDUCE RISK",
+      "trader_action": "REDUCE EXPOSURE",
       "quality_ready": true
     }
   ]
