@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-15T04:58:40.168295+00:00",
+  "generated_at_utc": "2026-12-16T03:40:49.210645+00:00",
   "tracked_states": [
     "ARMED",
     "LONG_READY",
     "WATCH"
   ],
-  "signal_count": 68,
-  "scored_count": 67,
+  "signal_count": 69,
+  "scored_count": 68,
   "summary": {
     "ARMED": {
-      "signals": 43,
+      "signals": 44,
       "24h": {
         "n": 43,
         "avg_forward_return": -0.0075162438865146695,
@@ -25,11 +25,11 @@
         "positive_rate": 0.3333333333333333
       },
       "7d": {
-        "n": 41,
-        "avg_forward_return": -0.09179561455911961,
-        "avg_mfe": 0.031069000774390558,
-        "avg_mae": -0.13126118946681328,
-        "positive_rate": 0.0975609756097561
+        "n": 42,
+        "avg_forward_return": -0.09073903105845152,
+        "avg_mfe": 0.03207491266354016,
+        "avg_mae": -0.13010191723277023,
+        "positive_rate": 0.09523809523809523
       }
     },
     "LONG_READY": {
@@ -60,9 +60,9 @@
       "signals": 23,
       "24h": {
         "n": 23,
-        "avg_forward_return": -0.007880169124028422,
+        "avg_forward_return": -0.008407905483870265,
         "avg_mfe": 0.02342748603870189,
-        "avg_mae": -0.036529995998139386,
+        "avg_mae": -0.03724297709170202,
         "positive_rate": 0.391304347826087
       },
       "72h": {
@@ -73,11 +73,11 @@
         "positive_rate": 0.2727272727272727
       },
       "7d": {
-        "n": 19,
-        "avg_forward_return": -0.06146960394505367,
-        "avg_mfe": 0.03851161130750771,
-        "avg_mae": -0.12778892709856604,
-        "positive_rate": 0.15789473684210525
+        "n": 20,
+        "avg_forward_return": -0.06193882809425934,
+        "avg_mfe": 0.040169735455601624,
+        "avg_mae": -0.1255982958225451,
+        "positive_rate": 0.15
       }
     }
   },
@@ -1623,6 +1623,12 @@
           "mfe": 0.07331730011867377,
           "mae": -0.02957813041514823,
           "bars": 18
+        },
+        "7d": {
+          "forward_return": -0.047419107531059934,
+          "mfe": 0.07331730011867377,
+          "mae": -0.08257175563700514,
+          "bars": 42
         }
       }
     },
@@ -1642,6 +1648,12 @@
           "mfe": 0.07167409426938609,
           "mae": -0.042625701253080295,
           "bars": 18
+        },
+        "7d": {
+          "forward_return": -0.07085408692916684,
+          "mfe": 0.07167409426938609,
+          "mae": -0.08397630157814706,
+          "bars": 42
         }
       }
     },
@@ -1702,12 +1714,18 @@
       "entry_price": 47363.9,
       "horizons": {
         "24h": {
-          "forward_return": -0.05598778816778183,
+          "forward_return": -0.06812572444414422,
           "mfe": 0.0010788807509516385,
-          "mae": -0.06141597292452694,
+          "mae": -0.07781453807646743,
           "bars": 6
         }
       }
+    },
+    {
+      "signal_time": "2026-12-15T04:58:39.311979+00:00",
+      "state": "ARMED",
+      "entry_price": 45190.7,
+      "horizons": {}
     }
   ],
   "interpretation": "Descriptive shadow statistics only; not calibrated probabilities or proof of edge."
