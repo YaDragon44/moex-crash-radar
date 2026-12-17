@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T15:01:41.306656+00:00",
+  "generated_at_utc": "2026-12-17T20:31:22.212838+00:00",
   "tracked_states": [
     "ARMED",
     "LONG_READY",
@@ -59,11 +59,11 @@
     "WATCH": {
       "signals": 25,
       "24h": {
-        "n": 24,
-        "avg_forward_return": -0.006040314515608852,
-        "avg_mfe": 0.02461140643716531,
-        "avg_mae": -0.037073647347696866,
-        "positive_rate": 0.4166666666666667
+        "n": 25,
+        "avg_forward_return": -0.0042390532402174054,
+        "avg_mfe": 0.026183348742368648,
+        "avg_mae": -0.03552566615021479,
+        "positive_rate": 0.44
       },
       "72h": {
         "n": 23,
@@ -73,11 +73,11 @@
         "positive_rate": 0.2608695652173913
       },
       "7d": {
-        "n": 20,
-        "avg_forward_return": -0.06193882809425934,
-        "avg_mfe": 0.040169735455601624,
-        "avg_mae": -0.1255982958225451,
-        "positive_rate": 0.15
+        "n": 21,
+        "avg_forward_return": -0.060359882370836726,
+        "avg_mfe": 0.039769827368478936,
+        "avg_mae": -0.1243896601780001,
+        "positive_rate": 0.14285714285714285
       }
     }
   },
@@ -1673,6 +1673,12 @@
           "mfe": 0.03177166562602518,
           "mae": -0.03379086281523502,
           "bars": 18
+        },
+        "7d": {
+          "forward_return": -0.02878096790238438,
+          "mfe": 0.03177166562602518,
+          "mae": -0.10021694728710062,
+          "bars": 42
         }
       }
     },
@@ -1765,8 +1771,8 @@
       "entry_price": 43970.5,
       "horizons": {
         "24h": {
-          "forward_return": 0.048414277754403656,
-          "mfe": 0.05184157560182401,
+          "forward_return": 0.03562615844714068,
+          "mfe": 0.053968001273581256,
           "mae": -0.0331790632355784,
           "bars": 6
         }
@@ -1776,7 +1782,14 @@
       "signal_time": "2026-12-16T23:00:59.615840+00:00",
       "state": "WATCH",
       "entry_price": 43791.6,
-      "horizons": {}
+      "horizons": {
+        "24h": {
+          "forward_return": 0.0517793366764403,
+          "mfe": 0.061783538395491444,
+          "mae": 0.0016258825893551432,
+          "bars": 6
+        }
+      }
     }
   ],
   "interpretation": "Descriptive shadow statistics only; not calibrated probabilities or proof of edge."
