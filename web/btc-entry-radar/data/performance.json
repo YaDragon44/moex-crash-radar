@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-18T14:57:03.921126+00:00",
+  "generated_at_utc": "2026-12-18T20:28:53.548976+00:00",
   "tracked_states": [
     "ARMED",
     "LONG_READY",
     "WATCH"
   ],
   "signal_count": 73,
-  "scored_count": 72,
+  "scored_count": 73,
   "summary": {
     "ARMED": {
       "signals": 46,
@@ -57,7 +57,7 @@
       }
     },
     "WATCH": {
-      "signals": 25,
+      "signals": 26,
       "24h": {
         "n": 25,
         "avg_forward_return": -0.005348581094874465,
@@ -1807,6 +1807,12 @@
       "signal_time": "2026-12-18T05:08:50.052002+00:00",
       "state": "ARMED",
       "entry_price": 44743.8,
+      "horizons": {}
+    },
+    {
+      "signal_time": "2026-12-18T14:57:02.960327+00:00",
+      "state": "WATCH",
+      "entry_price": 44533.7,
       "horizons": {}
     }
   ],
