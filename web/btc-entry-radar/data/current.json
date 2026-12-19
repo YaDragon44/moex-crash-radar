@@ -1,10 +1,10 @@
 {
   "input": {
     "fgi": 12.0,
-    "price_confirm_4h": true,
+    "price_confirm_4h": false,
     "new_local_low_4h": false,
     "oi_regime": "STABLE",
-    "stop_atr": 3.3731270842275545,
+    "stop_atr": 3.8448237096162257,
     "data_ready": true,
     "position_open": false
   },
@@ -20,33 +20,33 @@
     "invalidation": "Valid stop <=2 ATR"
   },
   "market": {
-    "price": 46933.9,
-    "timestamp": "2026-12-19T00:00:00+00:00",
-    "age_h": 4.987617117777777,
+    "price": 47226.4,
+    "timestamp": "2026-12-19T08:00:00+00:00",
+    "age_h": 6.060043926944444,
     "fresh": true,
-    "price_confirm_4h": true,
+    "price_confirm_4h": false,
     "new_local_low_4h": false,
-    "atr14_4h": 1081.678571428572,
+    "atr14_4h": 1016.5857142857141,
     "swing_low_4h": 43826.1,
-    "stop_price": 43285.260714285716,
-    "stop_atr": 3.3731270842275545
+    "stop_price": 43317.80714285714,
+    "stop_atr": 3.8448237096162257
   },
   "crowd": {
     "value": 12.0,
     "classification": "Extreme Fear",
     "timestamp": "2026-12-19T00:00:00+00:00",
-    "age_h": 4.987617117777777,
+    "age_h": 14.060043926944443,
     "fresh": true
   },
   "open_interest": {
     "regime": "STABLE",
-    "timestamp": "2026-12-19T04:00:00+00:00",
-    "age_h": 0.9876171177777778,
+    "timestamp": "2026-12-19T12:00:00+00:00",
+    "age_h": 2.0600439269444446,
     "fresh": true,
-    "oi_value": 3140570.0100000123,
-    "delta_24h": -0.017577743443242255,
+    "oi_value": 3250778.220000011,
+    "delta_24h": 0.013776380239218566,
     "delta_p10": -0.07351023351910456,
-    "delta_p90": 0.05939169841628873,
+    "delta_p90": 0.05443765217678846,
     "points": 100
   },
   "quality": {
@@ -58,5 +58,5 @@
     "oi": "LIVE",
     "errors": {}
   },
-  "generated_at_utc": "2026-12-19T04:59:15.421624+00:00"
+  "generated_at_utc": "2026-12-19T14:03:36.158137+00:00"
 }
