@@ -1,6 +1,6 @@
 {
   "version": "1.5",
-  "generated_at": "2026-12-19T10:44:25.510801+00:00",
+  "generated_at": "2026-12-20T10:47:35.596744+00:00",
   "source_status": {
     "coingecko_global": "LIVE",
     "coingecko_stablecoins": "LIVE",
@@ -14,66 +14,66 @@
     "gate_contract_stats": null
   },
   "market": {
-    "total_market_cap": 1772218039289.299,
-    "total_change_24h_pct": 3.6240704836290063,
-    "btc_dominance_pct": 53.35597797031536,
-    "btc_cap": 945584266629.1531,
-    "alt_cap": 826633772660.146
+    "total_market_cap": 1722349781000.751,
+    "total_change_24h_pct": -5.5852501908645245,
+    "btc_dominance_pct": 54.05874925929911,
+    "btc_cap": 931080749479.2833,
+    "alt_cap": 791269031521.4677
   },
   "derivatives": {
-    "btc_price": 47014.6,
-    "price_change_24h_pct": 5.71,
-    "oi_usd": 3637441122.63126,
-    "oi_change_24h_pct": 5.301283283645608,
-    "funding_pct": 0.01,
-    "long_short_ratio": 1.3159053384700055
+    "btc_price": 46374.5,
+    "price_change_24h_pct": -1.35,
+    "oi_usd": 3531199088.2386,
+    "oi_change_24h_pct": -2.83488976456,
+    "funding_pct": 0.00268,
+    "long_short_ratio": 1.4010596451794173
   },
   "context": {
-    "stablecoin_market_cap": 284172195577.0,
-    "stablecoin_market_cap_change_24h_pct": -0.4365700886847401,
+    "stablecoin_market_cap": 284565012028.0,
+    "stablecoin_market_cap_change_24h_pct": 0.09113401115041775,
     "semantic": "market-cap change proxy; not literal net inflow"
   },
   "crowd": {
     "model": "v2-provisional",
     "factors": {
-      "oi_price": 80,
-      "funding": 75,
+      "oi_price": 35,
+      "funding": 50,
       "long_short": 85,
       "liquidation_risk": null,
       "news": null,
-      "flows": 20
+      "flows": 65
     },
     "coverage_pct": 70,
     "derivative_factor_count": 3,
     "external_context_present": true,
     "quality_passed": true,
-    "score": 67,
-    "state": "GREED",
-    "action": "REDUCE"
+    "score": 56,
+    "state": "NEUTRAL",
+    "action": "WAIT"
   },
   "risk": {
     "model": "risk-v1-provisional",
     "provisional": true,
     "coverage_pct": 100,
-    "score": 50,
+    "score": 52,
     "status": "ELEVATED",
     "components": {
-      "market_stress": 15,
-      "leverage": 70,
-      "funding_extreme": 45,
+      "market_stress": 75,
+      "leverage": 45,
+      "funding_extreme": 20,
       "positioning_extreme": 65,
-      "liquidity_context": 75
+      "liquidity_context": 35
     },
     "reason": "Provisional composite; historical calibration required"
   },
   "regime": {
     "model": "regime-v1-provisional",
     "provisional": true,
-    "status": "RISK-ON / OVERHEATED",
-    "candidate": "RISK-ON / OVERHEATED",
+    "status": "RISK-OFF",
+    "candidate": "RISK-OFF",
     "candidate_count": 1,
     "confirmed": false,
-    "transition": "WATCH RISK-ON / OVERHEATED · 1/2",
+    "transition": "WATCH RISK-OFF · 1/2",
     "confirmation_rule": "2 consecutive observations"
   },
   "capital_flow": {
@@ -82,16 +82,16 @@
     "reason": "7D persistent history required"
   },
   "transition": {
-    "status": "WATCH RISK-ON / OVERHEATED · 1/2",
+    "status": "WATCH RISK-OFF · 1/2",
     "confirmed": false
   },
   "action_engine": {
-    "investor": "DO NOT CHASE",
-    "trader": "SELECTIVE LONG",
+    "investor": "REDUCE RISK",
+    "trader": "REDUCE EXPOSURE",
     "why": [
-      "Stablecoin liquidity 75/100",
-      "Price/OI leverage 70/100",
-      "Long/Short extremity 65/100"
+      "Market stress 75/100",
+      "Long/Short extremity 65/100",
+      "Price/OI leverage 45/100"
     ],
     "provisional": true
   }
