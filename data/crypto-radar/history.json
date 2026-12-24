@@ -2,11 +2,11 @@
   "version": "1.6",
   "cadence_minutes": 15,
   "retention_records": 2880,
-  "record_count": 1016,
+  "record_count": 1017,
   "first_generated_at": "2026-09-12T15:13:27.289827+00:00",
-  "last_generated_at": "2026-12-23T12:15:53.495234+00:00",
+  "last_generated_at": "2026-12-24T12:24:06.728599+00:00",
   "confirmed_transition_count": 41,
-  "regime_change_count": 80,
+  "regime_change_count": 81,
   "records": [
     {
       "generated_at": "2026-09-12T15:13:27.289827+00:00",
@@ -18294,6 +18294,24 @@
       "transition": "WATCH RISK-ON / OVERHEATED · 1/2",
       "investor_action": "DO NOT CHASE",
       "trader_action": "SELECTIVE LONG",
+      "quality_ready": true
+    },
+    {
+      "generated_at": "2026-12-24T12:24:06.728599+00:00",
+      "btc_price": 48317.1,
+      "btc_change_24h_pct": 2.04,
+      "total_change_24h_pct": -0.9096749035857971,
+      "crowd_score": 72,
+      "crowd_state": "GREED",
+      "risk_score": 48,
+      "risk_status": "ELEVATED",
+      "regime": "DISTRIBUTION",
+      "regime_candidate": "DISTRIBUTION",
+      "regime_confirmed": false,
+      "candidate_count": 1,
+      "transition": "WATCH DISTRIBUTION · 1/2",
+      "investor_action": "REDUCE RISK",
+      "trader_action": "REDUCE EXPOSURE",
       "quality_ready": true
     }
   ]
