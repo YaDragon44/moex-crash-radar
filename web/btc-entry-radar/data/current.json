@@ -1,10 +1,10 @@
 {
   "input": {
-    "fgi": 10.0,
+    "fgi": 13.0,
     "price_confirm_4h": false,
     "new_local_low_4h": false,
-    "oi_regime": "LEVERAGE_BUILD_UP",
-    "stop_atr": 2.0221709982782836,
+    "oi_regime": "MODERATE_BUILD",
+    "stop_atr": 2.016435093290989,
     "data_ready": true,
     "position_open": false
   },
@@ -20,33 +20,33 @@
     "invalidation": "Valid stop <=2 ATR"
   },
   "market": {
-    "price": 46674.5,
-    "timestamp": "2026-12-23T12:00:00+00:00",
-    "age_h": 6.9514891627777775,
+    "price": 47060.7,
+    "timestamp": "2026-12-23T20:00:00+00:00",
+    "age_h": 4.222712889444444,
     "fresh": true,
     "price_confirm_4h": false,
     "new_local_low_4h": false,
-    "atr14_4h": 1132.5928571428578,
-    "swing_low_4h": 44950.5,
-    "stop_price": 44384.203571428574,
-    "stop_atr": 2.0221709982782836
+    "atr14_4h": 1079.5714285714291,
+    "swing_low_4h": 45423.6,
+    "stop_price": 44883.81428571428,
+    "stop_atr": 2.016435093290989
   },
   "crowd": {
-    "value": 10.0,
+    "value": 13.0,
     "classification": "Extreme Fear",
-    "timestamp": "2026-12-23T00:00:00+00:00",
-    "age_h": 18.95148916277778,
+    "timestamp": "2026-12-24T00:00:00+00:00",
+    "age_h": 0.22271288944444442,
     "fresh": true
   },
   "open_interest": {
-    "regime": "LEVERAGE_BUILD_UP",
-    "timestamp": "2026-12-23T16:00:00+00:00",
-    "age_h": 2.9514891627777775,
+    "regime": "MODERATE_BUILD",
+    "timestamp": "2026-12-24T00:00:00+00:00",
+    "age_h": 0.22271288944444442,
     "fresh": true,
-    "oi_value": 3272762.370000016,
-    "delta_24h": 0.04540218762825199,
-    "delta_p10": -0.0493104990329062,
-    "delta_p90": 0.04504948077253306,
+    "oi_value": 3263266.4400000176,
+    "delta_24h": 0.03432524759567901,
+    "delta_p10": -0.04643665330315009,
+    "delta_p90": 0.0496524288462765,
     "points": 100
   },
   "quality": {
@@ -58,5 +58,5 @@
     "oi": "LIVE",
     "errors": {}
   },
-  "generated_at_utc": "2026-12-23T18:57:05.360986+00:00"
+  "generated_at_utc": "2026-12-24T00:13:21.766402+00:00"
 }
