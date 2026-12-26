@@ -1,21 +1,21 @@
 {
-  "generated_at_utc": "2026-12-26T20:05:06.360760+00:00",
+  "generated_at_utc": "2026-12-26T23:37:46.165834+00:00",
   "tracked_states": [
     "ARMED",
     "LONG_READY",
     "WATCH"
   ],
-  "signal_count": 86,
+  "signal_count": 87,
   "scored_count": 85,
   "summary": {
     "ARMED": {
       "signals": 52,
       "24h": {
         "n": 52,
-        "avg_forward_return": -0.009480300584856334,
+        "avg_forward_return": -0.009540181178287012,
         "avg_mfe": 0.011627366360731518,
         "avg_mae": -0.03156752961197347,
-        "positive_rate": 0.25
+        "positive_rate": 0.23076923076923078
       },
       "72h": {
         "n": 51,
@@ -2084,7 +2084,7 @@
       "entry_price": 49457.4,
       "horizons": {
         "24h": {
-          "forward_return": 0.00025274276448006283,
+          "forward_return": -0.002861048093915186,
           "mfe": 0.013941290888724422,
           "mae": -0.015987496309955773,
           "bars": 6
