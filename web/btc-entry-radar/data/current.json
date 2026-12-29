@@ -1,51 +1,51 @@
 {
   "input": {
-    "fgi": 13.0,
-    "price_confirm_4h": false,
+    "fgi": 12.0,
+    "price_confirm_4h": true,
     "new_local_low_4h": false,
-    "oi_regime": "STABLE",
-    "stop_atr": 1.734394660814772,
+    "oi_regime": "DELEVERAGING",
+    "stop_atr": 2.3796595539675134,
     "data_ready": true,
     "position_open": false
   },
   "output": {
-    "state": "ARMED",
-    "action": "WAIT FOR 4H CONFIRMATION",
+    "state": "NO_TRADE",
+    "action": "WAIT",
     "standard_size": 0.0,
     "why": [
-      "F&G permits long search",
-      "BTC has stopped making a local low",
-      "4H breakout confirmation is still absent"
+      "Risk gate failed",
+      "Stop distance is invalid or >2 ATR",
+      "Entry is too late or structure unclear"
     ],
-    "invalidation": "New local low"
+    "invalidation": "Valid stop <=2 ATR"
   },
   "market": {
-    "price": 48555.9,
-    "timestamp": "2026-12-28T12:00:00+00:00",
-    "age_h": 6.930683928611112,
+    "price": 49017.7,
+    "timestamp": "2026-12-28T20:00:00+00:00",
+    "age_h": 6.9181688375,
     "fresh": true,
-    "price_confirm_4h": false,
+    "price_confirm_4h": true,
     "new_local_low_4h": false,
-    "atr14_4h": 709.5785714285719,
+    "atr14_4h": 711.6714285714291,
     "swing_low_4h": 47680.0,
-    "stop_price": 47325.21071428571,
-    "stop_atr": 1.734394660814772
+    "stop_price": 47324.16428571429,
+    "stop_atr": 2.3796595539675134
   },
   "crowd": {
-    "value": 13.0,
+    "value": 12.0,
     "classification": "Extreme Fear",
-    "timestamp": "2026-12-28T00:00:00+00:00",
-    "age_h": 18.93068392861111,
+    "timestamp": "2026-12-29T00:00:00+00:00",
+    "age_h": 2.9181688375,
     "fresh": true
   },
   "open_interest": {
-    "regime": "STABLE",
-    "timestamp": "2026-12-28T16:00:00+00:00",
-    "age_h": 2.9306839286111113,
+    "regime": "DELEVERAGING",
+    "timestamp": "2026-12-29T00:00:00+00:00",
+    "age_h": 2.9181688375,
     "fresh": true,
-    "oi_value": 3426776.970000014,
-    "delta_24h": -0.029219645369977343,
-    "delta_p10": -0.0333545514959747,
+    "oi_value": 3331516.9400000134,
+    "delta_24h": -0.03564946556480386,
+    "delta_p10": -0.03540090313439772,
     "delta_p90": 0.03934160934619493,
     "points": 100
   },
@@ -58,5 +58,5 @@
     "oi": "LIVE",
     "errors": {}
   },
-  "generated_at_utc": "2026-12-28T18:55:50.462143+00:00"
+  "generated_at_utc": "2026-12-29T02:55:05.407815+00:00"
 }
